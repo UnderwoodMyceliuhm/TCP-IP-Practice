@@ -27,42 +27,50 @@ namespace App
             //arg 2 is the port num
             IPEndPoint ipendpt = new IPEndPoint(ipaddr, 23000);
 
-            listenerSock.Bind(ipendpt);
-            listenerSock.Listen(5); //5 is how many clients can wait for a connection while the system is busy
 
-            //accepting client
-            Console.WriteLine("About to accept incoming connection.\n");
-            Socket clientSocket = listenerSock.Accept(); //blocking operation and getting client socket, program cant move forward til this is finished
-            Console.WriteLine("Client connected. " + clientSocket.ToString() + " - IP End Point: " +  clientSocket.RemoteEndPoint.ToString() + '\n');
-
-
-
-
-
-            //COMMUNICATION WITH CLIENT
-
-            //getting data from client [communication from client
-            byte[] receivedData = new byte[128];
-            while (true) //looping to test better
+            try
             {
-                int numReceivedBytes = clientSocket.Receive(receivedData);
-                //converting received data into ASCII str
-                string receivedText = Encoding.ASCII.GetString(receivedData, 0, numReceivedBytes);
-                //print data
-                Console.WriteLine("Number of received bytes: " + numReceivedBytes + '\n' + "Received data: " + receivedText + '\n'); //printing data
+                listenerSock.Bind(ipendpt);
+                listenerSock.Listen(5); //5 is how many clients can wait for a connection while the system is busy
 
-                //communication to client
-                clientSocket.Send(receivedData); //sending data back to sender
+                //accepting client
+                Console.WriteLine("About to accept incoming connection.\n");
+                Socket clientSocket = listenerSock.Accept(); //blocking operation and getting client socket, program cant move forward til this is finished
+                Console.WriteLine("Client connected. " + clientSocket.ToString() + " - IP End Point: " + clientSocket.RemoteEndPoint.ToString() + '\n');
 
-                //break out of infinite loop
-                if (receivedText == "x" || receivedText == "X")
+
+
+
+
+                //COMMUNICATION WITH CLIENT
+
+                //getting data from client [communication from client
+                byte[] receivedData = new byte[128];
+                while (true) //looping to test better
                 {
-                    break;
-                }
+                    int numReceivedBytes = clientSocket.Receive(receivedData);
+                    //converting received data into ASCII str
+                    string receivedText = Encoding.ASCII.GetString(receivedData, 0, numReceivedBytes);
+                    //print data
+                    Console.WriteLine("Number of received bytes: " + numReceivedBytes + '\n' + "Received data: " + receivedText + '\n'); //printing data
 
-                //cleaning up for next loop
-                Array.Clear(receivedData, 0, receivedData.Length); //clearing buffer, otherwise data will be screwed up
-                numReceivedBytes = 0;
+                    //communication to client
+                    clientSocket.Send(receivedData); //sending data back to sender
+
+                    //break out of infinite loop
+                    if (receivedText == "x" || receivedText == "X")
+                    {
+                        break;
+                    }
+
+                    //cleaning up for next loop
+                    Array.Clear(receivedData, 0, receivedData.Length); //clearing buffer, otherwise data will be screwed up
+                    numReceivedBytes = 0;
+                }
+            }
+            catch (Exception e)
+            {
+                Console.WriteLine(e.ToString());
             }
             
         }

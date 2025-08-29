@@ -1,0 +1,7 @@
+C:\PG\Personal\TCPIPCSharpCourse\TCP-IP-Practice\ClientSideApp\ClientSideApp\obj\Debug\ClientSideApp.csproj.AssemblyReference.cache
+C:\PG\Personal\TCPIPCSharpCourse\TCP-IP-Practice\ClientSideApp\ClientSideApp\obj\Debug\ClientSideApp.csproj.CoreCompileInputs.cache
+C:\PG\Personal\TCPIPCSharpCourse\TCP-IP-Practice\ClientSideApp\ClientSideApp\bin\Debug\ClientSideApp.exe.config
+C:\PG\Personal\TCPIPCSharpCourse\TCP-IP-Practice\ClientSideApp\ClientSideApp\bin\Debug\ClientSideApp.exe
+C:\PG\Personal\TCPIPCSharpCourse\TCP-IP-Practice\ClientSideApp\ClientSideApp\bin\Debug\ClientSideApp.pdb
+C:\PG\Personal\TCPIPCSharpCourse\TCP-IP-Practice\ClientSideApp\ClientSideApp\obj\Debug\ClientSideApp.exe
+C:\PG\Personal\TCPIPCSharpCourse\TCP-IP-Practice\ClientSideApp\ClientSideApp\obj\Debug\ClientSideApp.pdb

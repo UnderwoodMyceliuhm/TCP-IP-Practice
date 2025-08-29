@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\PG\\Personal\\TCPIPCSharpCourse\\TCP-IP-Practice\\ClientSideApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ECA4848C-34CE-4DC5-935A-A8013A240870}|ClientSideApp\\ClientSideApp.csproj|c:\\pg\\personal\\tcpipcsharpcourse\\tcp-ip-practice\\clientsideapp\\clientsideapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECA4848C-34CE-4DC5-935A-A8013A240870}|ClientSideApp\\ClientSideApp.csproj|solutionrelative:clientsideapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\PG\\Personal\\TCPIPCSharpCourse\\TCP-IP-Practice\\ClientSideApp\\ClientSideApp\\Program.cs",
+              "RelativeDocumentMoniker": "ClientSideApp\\Program.cs",
+              "ToolTip": "C:\\PG\\Personal\\TCPIPCSharpCourse\\TCP-IP-Practice\\ClientSideApp\\ClientSideApp\\Program.cs",
+              "RelativeToolTip": "ClientSideApp\\Program.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAowHUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T21:40:28.58Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
